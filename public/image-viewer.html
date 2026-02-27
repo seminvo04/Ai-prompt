@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Image générée</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #1a1a1a;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      text-align: center;
+      padding: 20px;
+    }
+    img {
+      max-width: 90%;
+      max-height: 70vh;
+      border-radius: 15px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+    }
+    .prompt {
+      margin-top: 20px;
+      font-size: 1.1em;
+      background: rgba(255,255,255,0.1);
+      padding: 15px;
+      border-radius: 10px;
+      max-width: 600px;
+    }
+    .btn {
+      margin-top: 20px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      border: none;
+      padding: 12px 30px;
+      border-radius: 8px;
+      font-size: 1em;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <img id="image" alt="Image générée" />
+  <button class="btn" onclick="history.back()">← Retour</button>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const imgUrl = params.get('img');
+    const promptText = params.get('prompt');
+
+    if (!imgUrl) {
+      document.body.innerHTML = "<p>❌ Aucune image trouvée.</p>";
+    } else {
+      document.getElementById('image').src = imgUrl;
+    }
+  </script>
+</body>
+</html>
