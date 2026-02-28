@@ -1,60 +1,92 @@
-Optimisation de Prompt IA & Génération d’Images
-📌 Présentation
+# AI Prompt Optimization & Image Generation
 
-Optimisation de Prompt IA & Génération d’Images est une application full-stack qui améliore les prompts fournis par l’utilisateur via une API IA avant de générer des images.
-Le système est conçu pour améliorer automatiquement la qualité des prompts, garantissant des résultats de génération d’images plus précis et pertinents.
+AI Prompt Optimization & Image Generation est une application full-stack permettant d’améliorer automatiquement un prompt utilisateur via une API d’intelligence artificielle avant de générer une image.
 
-Ce projet illustre la structuration de la logique backend, l’intégration d’API et la conception d’un pipeline d’application.
+Le système optimise la qualité du prompt afin d’obtenir des résultats plus précis et cohérents lors de la génération d’images.
 
-🚀 Fonctionnalités
+Ce projet met en avant la conception d’architecture backend, l’orchestration d’API et la mise en place d’un pipeline structuré de traitement des requêtes — dans une logique d’ingénierie logicielle.
 
-Optimisation des prompts via une API IA
+---
 
-Amélioration automatique des entrées utilisateur
+## 🚀 Fonctionnalités
 
-Pipeline de génération d’images
+- Optimisation automatique des prompts via une API IA
+- Pipeline structuré de traitement des requêtes
+- Génération d’images basée sur IA
+- Interface frontend simple et fonctionnelle
+- Backend Express pour la gestion des requêtes
+- Communication asynchrone avec API externe
+- Séparation claire frontend / backend
 
-Interface frontend pour l’interaction utilisateur
+---
 
-Serveur backend pour le traitement des requêtes
+## 🏗️ Architecture du système
 
-Communication API structurée
+L’application repose sur une architecture client-serveur :
 
-🏗️ Architecture
+1. L’utilisateur saisit un prompt via l’interface web.
+2. Le backend reçoit et valide la requête.
+3. Le prompt est envoyé à une API d’optimisation.
+4. Le prompt optimisé est récupéré.
+5. Une seconde requête déclenche la génération d’image.
+6. L’image générée est renvoyée et affichée à l’utilisateur.
 
-Le système suit une architecture simple client-serveur :
+Cette approche permet un prétraitement intelligent des entrées afin d’améliorer la qualité du résultat final.
 
-L’utilisateur soumet un prompt via l’interface frontend
+---
 
-Le backend reçoit le prompt
+## 🛠️ Stack technique
 
-Le backend envoie le prompt à une API IA d’optimisation
+### Backend
+- Node.js
+- Express.js
 
-Le prompt optimisé est renvoyé
+### Frontend
+- HTML
+- JavaScript (Vanilla)
 
-La génération de l’image est déclenchée
+### Intégration IA
+- API externe pour optimisation de prompt
+- API externe pour génération d’image
 
-L’image finale est renvoyée à l’utilisateur
+---
 
-🛠️ Technologies utilisées
-Backend
+## 📦 Structure du projet
+``` Ai prompt/
+├── public/
+│ ├── index.html
+│ ├── image-viewer.html
+│
+├── server.js
+├── package.json
+├── package-lock.json
+└── .gitignore
+```
 
-Node.js
+---
 
-Express.js
+## ⚙️ Installation
 
-Frontend
+Cloner le projet :
 
-HTML
-
-JavaScript
-
-Intégration IA
-
-API IA externe (optimisation de prompt & génération d’images)
-
-⚙️ Installation
-git clone https://github.com/seminvo04/ai-prompt-optimization.git
+```bash
+git clone https://github.com/seminvo04/Ai-prompt.git
 cd ai-prompt-optimization
+```
+Installer les dépendances :
+```
 npm install
-node server.js 
+```
+Démarrer le serveur :
+```
+node server.js
+```
+Ouvrir ensuite dans le navigateur :
+
+http://localhost:3000
+
+👨‍💻 Auteur
+
+Réalisé par Eunock CHEDEME. N'hésitez pas à poser vos questions, signaler un bug ou proposer des idées.
+
+Vos suggestions sont les bienvenues 🙂
